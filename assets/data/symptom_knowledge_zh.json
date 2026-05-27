@@ -1,0 +1,116 @@
+{
+  "schema": "identifier_symptoms.seed.v1",
+  "datasetVersion": "2026.05.12.1",
+  "items": [
+    {
+      "id": "builtin_circulation_cyanosis",
+      "title": "外周循环或血氧不足",
+      "category": "circulation",
+      "conditionType": "symptomPattern",
+      "bodySystem": "cardiovascular",
+      "urgency": "urgent",
+      "summary": "口唇发紫提示血氧或循环可能异常，伴随气短、胸闷时需要优先处理。",
+      "keywords": ["嘴唇发紫", "口唇青紫", "胸闷", "气短", "心悸"],
+      "commonSymptoms": ["嘴唇或指尖发紫", "气短", "胸闷", "心悸", "寒冷后加重"],
+      "redFlags": ["呼吸困难", "胸痛", "意识模糊", "血氧持续偏低"],
+      "possibleCauses": ["低氧血症", "外周循环变差", "心肺疾病", "寒冷刺激"],
+      "selfCare": "先保暖、停止剧烈活动，并尽量记录血氧、心率和出现时间。",
+      "reason": "口唇颜色发紫常见于血氧下降、外周循环变差或寒冷刺激；若同时有胸闷、气短、心悸，需要优先排查心肺相关问题。",
+      "nextStep": "记录出现时间、诱因和血氧数据；伴随呼吸困难时立即就医。",
+      "source": "builtIn",
+      "referenceLinks": [
+        "https://medlineplus.gov/ency/article/003215.htm",
+        "https://www.merckmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cyanosis"
+      ],
+      "contributorName": ""
+    },
+    {
+      "id": "builtin_endocrine_tremor",
+      "title": "低血糖、甲状腺或焦虑相关震颤",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "endocrineMetabolic",
+      "urgency": "soon",
+      "summary": "手抖需要结合进食、心率、出汗和情绪状态判断，常见于代谢或神经兴奋状态。",
+      "keywords": ["手抖", "心慌", "出汗", "饥饿", "乏力", "焦虑"],
+      "commonSymptoms": ["手抖", "心慌", "出汗", "饥饿感", "乏力"],
+      "redFlags": ["晕厥", "意识不清", "持续心跳过快", "体重明显下降"],
+      "possibleCauses": ["低血糖", "甲状腺功能亢进", "咖啡因摄入", "焦虑或睡眠不足"],
+      "selfCare": "先回看是否空腹、咖啡因过量或睡眠不足；可在进食后观察是否缓解。",
+      "reason": "手抖可能由低血糖、甲状腺功能亢进、咖啡因摄入、情绪紧张等原因触发，需要结合进食、睡眠和心率变化判断。",
+      "nextStep": "补充进食后观察；反复发生可检查空腹血糖和甲状腺功能。",
+      "source": "builtIn",
+      "referenceLinks": [
+        "https://medlineplus.gov/ency/article/003192.htm",
+        "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+      ],
+      "contributorName": ""
+    },
+    {
+      "id": "builtin_urinary_smell",
+      "title": "饮食导致的尿液气味变化",
+      "category": "urinary",
+      "conditionType": "dietLifestyle",
+      "bodySystem": "urinary",
+      "urgency": "routine",
+      "summary": "尿味变重常和饮食、补剂或饮水少有关；合并尿痛尿频时再考虑感染。",
+      "keywords": ["尿味大", "芦笋", "咖啡", "脱水", "气味重"],
+      "commonSymptoms": ["尿液气味重", "尿色偏深", "饮水少后明显"],
+      "redFlags": ["尿痛", "尿频", "发热", "腰痛"],
+      "possibleCauses": ["芦笋或咖啡", "维生素补充剂", "饮水不足", "尿路感染"],
+      "selfCare": "增加饮水并回看 24 小时内饮食、补剂和咖啡摄入。",
+      "reason": "芦笋、咖啡、维生素补充剂和饮水不足都可能让尿液气味变重；若伴随尿痛、尿频或发热，则要考虑感染。",
+      "nextStep": "增加饮水并回看近期饮食；出现尿痛尿频时做尿常规。",
+      "source": "builtIn",
+      "referenceLinks": [
+        "https://medlineplus.gov/ency/article/007298.htm",
+        "https://www.mayoclinic.org/symptoms/urine-odor/basics/causes/sym-20050704"
+      ],
+      "contributorName": ""
+    },
+    {
+      "id": "builtin_urinary_red",
+      "title": "食物色素或泌尿系统出血线索",
+      "category": "urinary",
+      "conditionType": "symptomPattern",
+      "bodySystem": "urinary",
+      "urgency": "soon",
+      "summary": "尿色偏红可能来自食物色素，也可能是血尿；没有相关饮食时要更谨慎。",
+      "keywords": ["颜色偏红", "尿红", "火龙果", "甜菜", "血尿", "腰痛"],
+      "commonSymptoms": ["尿液粉红或红色", "尿色突然变化", "可能伴腰痛或尿痛"],
+      "redFlags": ["明显血尿", "腰部绞痛", "发热", "尿痛尿频"],
+      "possibleCauses": ["红心火龙果", "甜菜", "血尿", "泌尿结石", "尿路感染"],
+      "selfCare": "先核对近期是否吃过红心火龙果、甜菜等；不确定时不要只按食物解释。",
+      "reason": "红心火龙果、甜菜等食物色素可让尿液偏红；如果没有相关饮食，或伴随腰痛、尿痛，需要排查血尿、结石或感染。",
+      "nextStep": "先核对 24 小时内饮食；不确定时保留尿样并做尿常规。",
+      "source": "builtIn",
+      "referenceLinks": [
+        "https://medlineplus.gov/ency/article/003138.htm",
+        "https://www.mayoclinic.org/symptoms/blood-in-urine/basics/causes/sym-20050728"
+      ],
+      "contributorName": ""
+    },
+    {
+      "id": "builtin_spine_hair",
+      "title": "局部多毛与皮肤发育线索",
+      "category": "spineSkin",
+      "conditionType": "developmental",
+      "bodySystem": "skinSpine",
+      "urgency": "soon",
+      "summary": "腰骶部异常多毛多为皮肤线索；若从小存在或伴神经症状，需要关注脊柱发育。",
+      "keywords": ["腰椎汗毛旺盛", "腰骶部多毛", "皮肤凹陷", "胎记", "腰痛"],
+      "commonSymptoms": ["腰骶部多毛", "局部皮肤凹陷", "特殊胎记或色素斑"],
+      "redFlags": ["下肢麻木无力", "大小便异常", "行走异常", "从小明显存在"],
+      "possibleCauses": ["局部毛发生长差异", "皮肤发育差异", "脊柱闭合相关问题"],
+      "selfCare": "拍照记录位置、范围和变化；留意是否伴随神经或大小便异常。",
+      "reason": "腰骶部异常多毛、凹陷或特殊色素斑，有时是皮肤发育差异的表现；少数情况需要关注脊柱闭合或神经发育相关问题。",
+      "nextStep": "拍照记录位置和范围；若从小存在或伴随神经症状，建议骨科或皮肤科评估。",
+      "source": "builtIn",
+      "referenceLinks": [
+        "https://medlineplus.gov/spinabifida.html",
+        "https://www.cdc.gov/spina-bifida/about/index.html"
+      ],
+      "contributorName": ""
+    }
+  ]
+}

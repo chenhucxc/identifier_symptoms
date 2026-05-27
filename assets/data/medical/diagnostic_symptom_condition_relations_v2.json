@@ -1,0 +1,1055 @@
+{
+  "schema": "identifier_symptoms.diagnostic_relations.v2",
+  "datasetVersion": "2026.05.18.2",
+  "sourceTitle": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状",
+  "items": [
+    {
+      "id": "diagnostic_relation_1",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "大叶性肺炎",
+      "cue": "伴寒战时常见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_2",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "败血症",
+      "cue": "伴寒战或出血时需考虑",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_3",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "急性胆囊炎",
+      "cue": "伴寒战可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_4",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "急性肾盂肾炎",
+      "cue": "伴寒战可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_5",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "疟疾",
+      "cue": "伴寒战或特征性热型",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_6",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "风湿热",
+      "cue": "可伴关节痛或皮疹",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_7",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "白血病",
+      "cue": "可伴出血、淋巴结或肝脾肿大",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_8",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "condition_title": "淋巴瘤",
+      "cue": "可伴淋巴结或肝脾肿大",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_9",
+      "symptom_id": "mucocutaneous_bleeding",
+      "symptom_title": "皮肤黏膜出血",
+      "condition_title": "过敏性紫癜",
+      "cue": "紫癜伴腹痛、关节痛或血尿",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_10",
+      "symptom_id": "mucocutaneous_bleeding",
+      "symptom_title": "皮肤黏膜出血",
+      "condition_title": "血小板减少性紫癜",
+      "cue": "紫癜伴广泛出血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_11",
+      "symptom_id": "mucocutaneous_bleeding",
+      "symptom_title": "皮肤黏膜出血",
+      "condition_title": "弥散性血管内凝血",
+      "cue": "紫癜伴广泛出血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_12",
+      "symptom_id": "mucocutaneous_bleeding",
+      "symptom_title": "皮肤黏膜出血",
+      "condition_title": "白血病",
+      "cue": "出血伴贫血和或发热",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_13",
+      "symptom_id": "mucocutaneous_bleeding",
+      "symptom_title": "皮肤黏膜出血",
+      "condition_title": "再生障碍性贫血",
+      "cue": "出血伴贫血和或发热",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_14",
+      "symptom_id": "mucocutaneous_bleeding",
+      "symptom_title": "皮肤黏膜出血",
+      "condition_title": "血友病",
+      "cue": "自幼轻伤后出血不止",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_15",
+      "symptom_id": "edema",
+      "symptom_title": "水肿",
+      "condition_title": "右心衰竭",
+      "cue": "低垂部位水肿，常伴颈静脉怒张",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_16",
+      "symptom_id": "edema",
+      "symptom_title": "水肿",
+      "condition_title": "肾炎或肾病",
+      "cue": "眼睑颜面先肿，可伴蛋白尿或血尿",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_17",
+      "symptom_id": "edema",
+      "symptom_title": "水肿",
+      "condition_title": "失代偿期肝硬化",
+      "cue": "常见腹水和下肢水肿",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_18",
+      "symptom_id": "edema",
+      "symptom_title": "水肿",
+      "condition_title": "甲状腺功能减退症",
+      "cue": "可见黏液性水肿",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_19",
+      "symptom_id": "edema",
+      "symptom_title": "水肿",
+      "condition_title": "营养不良",
+      "cue": "常伴消瘦或体重减轻",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_20",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "咽喉炎",
+      "cue": "常见干咳",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_21",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "支气管炎",
+      "cue": "常见咳嗽咳痰",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_22",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "支气管扩张",
+      "cue": "常见湿咳和较多痰液",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_23",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "支气管哮喘",
+      "cue": "可伴喘息",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_24",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "肺炎",
+      "cue": "可伴发热和咳痰",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_25",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "肺结核",
+      "cue": "可有慢性咳嗽",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_26",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "胃食管反流病",
+      "cue": "可引起慢性咳嗽",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_27",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "condition_title": "左心衰竭",
+      "cue": "肺淤血或肺水肿时可咳嗽咳痰",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_28",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "condition_title": "支气管扩张",
+      "cue": "常见原因之一",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_29",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "condition_title": "支气管肺癌",
+      "cue": "常见原因之一",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_30",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "condition_title": "支气管结核",
+      "cue": "常见原因之一",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_31",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "condition_title": "慢性支气管炎",
+      "cue": "可见咯血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_32",
+      "symptom_id": "cyanosis",
+      "symptom_title": "发绀",
+      "condition_title": "肺炎",
+      "cue": "肺性发绀常见相关疾病",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_33",
+      "symptom_id": "cyanosis",
+      "symptom_title": "发绀",
+      "condition_title": "慢性阻塞性肺疾病",
+      "cue": "肺性发绀常见相关疾病",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_34",
+      "symptom_id": "cyanosis",
+      "symptom_title": "发绀",
+      "condition_title": "肺栓塞",
+      "cue": "可因肺氧合作用不足出现",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_35",
+      "symptom_id": "cyanosis",
+      "symptom_title": "发绀",
+      "condition_title": "法洛四联症",
+      "cue": "发绀型先天性心脏病代表",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_36",
+      "symptom_id": "cyanosis",
+      "symptom_title": "发绀",
+      "condition_title": "右心衰竭",
+      "cue": "周围性或混合性发绀可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_37",
+      "symptom_id": "cyanosis",
+      "symptom_title": "发绀",
+      "condition_title": "高铁血红蛋白血症",
+      "cue": "急剧发绀且吸氧改善不明显",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_38",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "condition_title": "支气管哮喘",
+      "cue": "常见呼气性呼吸困难",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_39",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "condition_title": "慢性阻塞性肺疾病",
+      "cue": "活动后气短逐渐加重",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_40",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "condition_title": "左心衰竭",
+      "cue": "可见心源性呼吸困难",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_41",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "condition_title": "自发性气胸",
+      "cue": "突发呼吸困难",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_42",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "condition_title": "胸腔积液",
+      "cue": "病变范围较大时出现",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_43",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "condition_title": "自发性气胸",
+      "cue": "青壮年应考虑",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_44",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "condition_title": "急性心肌炎",
+      "cue": "青壮年可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_45",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "condition_title": "心绞痛",
+      "cue": "40岁以上需注意",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_46",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "condition_title": "急性心肌梗死",
+      "cue": "40岁以上需注意",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_47",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "condition_title": "主动脉夹层",
+      "cue": "需重点警惕",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_48",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "condition_title": "肺栓塞",
+      "cue": "伴呼吸困难或咯血时需考虑",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_49",
+      "symptom_id": "palpitation",
+      "symptom_title": "心悸",
+      "condition_title": "甲状腺功能亢进症",
+      "cue": "心率加快、搏动增强时常见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_50",
+      "symptom_id": "palpitation",
+      "symptom_title": "心悸",
+      "condition_title": "贫血",
+      "cue": "尤其急性失血时心悸明显",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_51",
+      "symptom_id": "palpitation",
+      "symptom_title": "心悸",
+      "condition_title": "阵发性室上性心动过速",
+      "cue": "心动过速可直接引起心悸",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_52",
+      "symptom_id": "palpitation",
+      "symptom_title": "心悸",
+      "condition_title": "高度房室传导阻滞",
+      "cue": "心率缓慢但搏动有力",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_53",
+      "symptom_id": "palpitation",
+      "symptom_title": "心悸",
+      "condition_title": "心房颤动",
+      "cue": "心律不齐时可感停跳或心慌",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_54",
+      "symptom_id": "palpitation",
+      "symptom_title": "心悸",
+      "condition_title": "心力衰竭",
+      "cue": "交感兴奋和心率增快可诱发",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_55",
+      "symptom_id": "heartburn_reflux",
+      "symptom_title": "烧心与反流",
+      "condition_title": "胃食管反流病",
+      "cue": "核心症状关联",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_56",
+      "symptom_id": "heartburn_reflux",
+      "symptom_title": "烧心与反流",
+      "condition_title": "弥漫性食管痉挛",
+      "cue": "伴间歇性胸痛和吞咽困难",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_57",
+      "symptom_id": "heartburn_reflux",
+      "symptom_title": "烧心与反流",
+      "condition_title": "系统性硬化症",
+      "cue": "伴雷诺现象、肌关节痛或皮肤改变",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_58",
+      "symptom_id": "dysphagia",
+      "symptom_title": "吞咽困难",
+      "condition_title": "食管癌",
+      "cue": "进行性吞咽困难需警惕",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_59",
+      "symptom_id": "dysphagia",
+      "symptom_title": "吞咽困难",
+      "condition_title": "贲门失弛缓症",
+      "cue": "可伴呃逆",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_60",
+      "symptom_id": "dysphagia",
+      "symptom_title": "吞咽困难",
+      "condition_title": "急性咽炎",
+      "cue": "吞咽疼痛时可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_61",
+      "symptom_id": "dysphagia",
+      "symptom_title": "吞咽困难",
+      "condition_title": "急性扁桃体炎",
+      "cue": "吞咽疼痛时可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_62",
+      "symptom_id": "nausea_vomiting",
+      "symptom_title": "恶心与呕吐",
+      "condition_title": "急性胃肠炎",
+      "cue": "伴腹痛腹泻",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_63",
+      "symptom_id": "nausea_vomiting",
+      "symptom_title": "恶心与呕吐",
+      "condition_title": "急性胆囊炎",
+      "cue": "伴右上腹痛、发热或寒战",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_64",
+      "symptom_id": "nausea_vomiting",
+      "symptom_title": "恶心与呕吐",
+      "condition_title": "胆石症",
+      "cue": "伴右上腹痛或黄疸",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_65",
+      "symptom_id": "nausea_vomiting",
+      "symptom_title": "恶心与呕吐",
+      "condition_title": "颅内高压",
+      "cue": "伴头痛和喷射性呕吐",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_66",
+      "symptom_id": "nausea_vomiting",
+      "symptom_title": "恶心与呕吐",
+      "condition_title": "青光眼",
+      "cue": "伴头痛和喷射性呕吐",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_67",
+      "symptom_id": "nausea_vomiting",
+      "symptom_title": "恶心与呕吐",
+      "condition_title": "梅尼埃病",
+      "cue": "伴眩晕和眼球震颤",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_68",
+      "symptom_id": "nausea_vomiting",
+      "symptom_title": "恶心与呕吐",
+      "condition_title": "早期妊娠",
+      "cue": "育龄妇女晨起呕吐",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_69",
+      "symptom_id": "hematemesis",
+      "symptom_title": "呕血",
+      "condition_title": "消化性溃疡",
+      "cue": "慢性周期性上腹痛时常见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_70",
+      "symptom_id": "hematemesis",
+      "symptom_title": "呕血",
+      "condition_title": "食管胃底静脉曲张破裂",
+      "cue": "可大量呕血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_71",
+      "symptom_id": "hematemesis",
+      "symptom_title": "呕血",
+      "condition_title": "急性糜烂出血性胃炎",
+      "cue": "常见原因之一",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_72",
+      "symptom_id": "hematemesis",
+      "symptom_title": "呕血",
+      "condition_title": "胃癌",
+      "cue": "中老年慢性上腹痛伴消瘦或贫血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_73",
+      "symptom_id": "hematemesis",
+      "symptom_title": "呕血",
+      "condition_title": "食管贲门黏膜撕裂综合征",
+      "cue": "剧烈呕吐后继发呕血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_74",
+      "symptom_id": "hematochezia",
+      "symptom_title": "便血",
+      "condition_title": "溃疡性结肠炎",
+      "cue": "结肠疾病相关",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_75",
+      "symptom_id": "hematochezia",
+      "symptom_title": "便血",
+      "condition_title": "结肠癌",
+      "cue": "结肠疾病相关",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_76",
+      "symptom_id": "hematochezia",
+      "symptom_title": "便血",
+      "condition_title": "痔",
+      "cue": "直肠肛管疾病相关",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_77",
+      "symptom_id": "hematochezia",
+      "symptom_title": "便血",
+      "condition_title": "肛裂",
+      "cue": "直肠肛管疾病相关",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_78",
+      "symptom_id": "hematochezia",
+      "symptom_title": "便血",
+      "condition_title": "缺血性肠炎",
+      "cue": "血管病变相关",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_79",
+      "symptom_id": "abdominal_pain",
+      "symptom_title": "腹痛",
+      "condition_title": "急性阑尾炎",
+      "cue": "常见转移性右下腹痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_80",
+      "symptom_id": "abdominal_pain",
+      "symptom_title": "腹痛",
+      "condition_title": "急性胆囊炎",
+      "cue": "右上腹痛可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_81",
+      "symptom_id": "abdominal_pain",
+      "symptom_title": "腹痛",
+      "condition_title": "急性胰腺炎",
+      "cue": "上腹痛可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_82",
+      "symptom_id": "abdominal_pain",
+      "symptom_title": "腹痛",
+      "condition_title": "异位妊娠破裂",
+      "cue": "下腹痛时需警惕",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_83",
+      "symptom_id": "diarrhea",
+      "symptom_title": "腹泻",
+      "condition_title": "感染性肠炎",
+      "cue": "急性腹泻常见原因",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_84",
+      "symptom_id": "diarrhea",
+      "symptom_title": "腹泻",
+      "condition_title": "慢性胰腺炎",
+      "cue": "吸收不良性腹泻可见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_85",
+      "symptom_id": "constipation",
+      "symptom_title": "便秘",
+      "condition_title": "肠梗阻",
+      "cue": "伴腹胀呕吐或停止排气排便时需警惕",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_86",
+      "symptom_id": "constipation",
+      "symptom_title": "便秘",
+      "condition_title": "结肠癌",
+      "cue": "慢性便秘需结合其他表现考虑",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_87",
+      "symptom_id": "jaundice",
+      "symptom_title": "黄疸",
+      "condition_title": "病毒性肝炎",
+      "cue": "常见相关疾病",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_88",
+      "symptom_id": "jaundice",
+      "symptom_title": "黄疸",
+      "condition_title": "肝硬化",
+      "cue": "可伴脾大",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_89",
+      "symptom_id": "jaundice",
+      "symptom_title": "黄疸",
+      "condition_title": "胆总管结石",
+      "cue": "可伴胆囊肿大或腹痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_90",
+      "symptom_id": "jaundice",
+      "symptom_title": "黄疸",
+      "condition_title": "胰头癌",
+      "cue": "梗阻性黄疸需考虑",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_91",
+      "symptom_id": "low_back_pain",
+      "symptom_title": "腰背痛",
+      "condition_title": "腰椎间盘突出症",
+      "cue": "常有腰痛和坐骨神经痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_92",
+      "symptom_id": "arthralgia",
+      "symptom_title": "关节痛",
+      "condition_title": "痛风",
+      "cue": "急性关节红肿热痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_93",
+      "symptom_id": "hematuria",
+      "symptom_title": "血尿",
+      "condition_title": "泌尿系结石",
+      "cue": "伴肾绞痛时特征性",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_94",
+      "symptom_id": "hematuria",
+      "symptom_title": "血尿",
+      "condition_title": "膀胱炎",
+      "cue": "伴尿频尿急尿痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_95",
+      "symptom_id": "urinary_irritation",
+      "symptom_title": "尿频、尿急与尿痛",
+      "condition_title": "膀胱炎",
+      "cue": "经典膀胱刺激征",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_96",
+      "symptom_id": "urinary_irritation",
+      "symptom_title": "尿频、尿急与尿痛",
+      "condition_title": "尿道炎",
+      "cue": "经典膀胱刺激征",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_97",
+      "symptom_id": "urinary_irritation",
+      "symptom_title": "尿频、尿急与尿痛",
+      "condition_title": "肾盂肾炎",
+      "cue": "伴双侧腰痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_98",
+      "symptom_id": "dysuria",
+      "symptom_title": "排尿困难",
+      "condition_title": "前列腺增生",
+      "cue": "夜尿增多后逐渐排尿困难",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_99",
+      "symptom_id": "dysuria",
+      "symptom_title": "排尿困难",
+      "condition_title": "前列腺炎",
+      "cue": "可伴尿频尿急",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_100",
+      "symptom_id": "urine_volume_change",
+      "symptom_title": "少尿、无尿与多尿",
+      "condition_title": "慢性肾炎",
+      "cue": "可见浓缩功能异常或尿量变化",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_101",
+      "symptom_id": "urine_volume_change",
+      "symptom_title": "少尿、无尿与多尿",
+      "condition_title": "慢性肾盂肾炎",
+      "cue": "可见多尿",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_102",
+      "symptom_id": "urine_volume_change",
+      "symptom_title": "少尿、无尿与多尿",
+      "condition_title": "尿崩症",
+      "cue": "典型多尿相关",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_103",
+      "symptom_id": "urinary_incontinence",
+      "symptom_title": "尿失禁",
+      "condition_title": "脑桥以上中枢病变",
+      "cue": "可出现逼尿肌反射亢进",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_104",
+      "symptom_id": "vaginal_bleeding",
+      "symptom_title": "阴道流血",
+      "condition_title": "异位妊娠",
+      "cue": "育龄女性需重点排查",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_105",
+      "symptom_id": "vaginal_bleeding",
+      "symptom_title": "阴道流血",
+      "condition_title": "流产",
+      "cue": "妊娠相关出血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_106",
+      "symptom_id": "vaginal_bleeding",
+      "symptom_title": "阴道流血",
+      "condition_title": "子宫肌瘤",
+      "cue": "可有经量增多",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_107",
+      "symptom_id": "obesity",
+      "symptom_title": "肥胖",
+      "condition_title": "库欣综合征",
+      "cue": "可见向心性肥胖",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_108",
+      "symptom_id": "obesity",
+      "symptom_title": "肥胖",
+      "condition_title": "甲状腺功能减退症",
+      "cue": "继发性肥胖相关",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_109",
+      "symptom_id": "weight_loss",
+      "symptom_title": "消瘦",
+      "condition_title": "慢性胃炎",
+      "cue": "可伴上腹不适",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_110",
+      "symptom_id": "weight_loss",
+      "symptom_title": "消瘦",
+      "condition_title": "消化性溃疡",
+      "cue": "可伴上腹痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_111",
+      "symptom_id": "weight_loss",
+      "symptom_title": "消瘦",
+      "condition_title": "胃癌",
+      "cue": "消瘦伴上腹症状需警惕",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_112",
+      "symptom_id": "headache",
+      "symptom_title": "头痛",
+      "condition_title": "偏头痛",
+      "cue": "常见相关疾病",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_113",
+      "symptom_id": "headache",
+      "symptom_title": "头痛",
+      "condition_title": "蛛网膜下腔出血",
+      "cue": "突发剧烈头痛需警惕",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_114",
+      "symptom_id": "headache",
+      "symptom_title": "头痛",
+      "condition_title": "颅内占位病变",
+      "cue": "伴呕吐或神经系统异常时考虑",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_115",
+      "symptom_id": "vertigo",
+      "symptom_title": "眩晕",
+      "condition_title": "梅尼埃病",
+      "cue": "常伴耳鸣、听力下降和恶心呕吐",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_116",
+      "symptom_id": "vertigo",
+      "symptom_title": "眩晕",
+      "condition_title": "脑干或小脑病变",
+      "cue": "可伴共济失调",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_117",
+      "symptom_id": "syncope",
+      "symptom_title": "晕厥",
+      "condition_title": "心源性晕厥",
+      "cue": "伴心率或心律明显改变",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_118",
+      "symptom_id": "syncope",
+      "symptom_title": "晕厥",
+      "condition_title": "低血糖",
+      "cue": "伴心悸、出汗和饥饿感",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_119",
+      "symptom_id": "syncope",
+      "symptom_title": "晕厥",
+      "condition_title": "通气过度综合征",
+      "cue": "可伴呼吸深快和手足发麻",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_120",
+      "symptom_id": "convulsion",
+      "symptom_title": "抽搐与惊厥",
+      "condition_title": "癫痫大发作",
+      "cue": "可伴瞳孔扩大和舌咬伤",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_121",
+      "symptom_id": "convulsion",
+      "symptom_title": "抽搐与惊厥",
+      "condition_title": "高热惊厥",
+      "cue": "小儿急性感染时常见",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_122",
+      "symptom_id": "convulsion",
+      "symptom_title": "抽搐与惊厥",
+      "condition_title": "脑膜炎",
+      "cue": "伴脑膜刺激征时需考虑",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_123",
+      "symptom_id": "consciousness_disorder",
+      "symptom_title": "意识障碍",
+      "condition_title": "脑出血",
+      "cue": "可伴瘫痪",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_124",
+      "symptom_id": "consciousness_disorder",
+      "symptom_title": "意识障碍",
+      "condition_title": "低血糖",
+      "cue": "常见代谢性原因",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_125",
+      "symptom_id": "consciousness_disorder",
+      "symptom_title": "意识障碍",
+      "condition_title": "一氧化碳中毒",
+      "cue": "可伴樱桃红色口唇",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_126",
+      "symptom_id": "sleep_disorder",
+      "symptom_title": "睡眠障碍",
+      "condition_title": "阻塞性睡眠呼吸障碍",
+      "cue": "打鼾、呼吸暂停和日间嗜睡",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_127",
+      "symptom_id": "sleep_disorder",
+      "symptom_title": "睡眠障碍",
+      "condition_title": "发作性睡病",
+      "cue": "日间过度嗜睡可伴猝倒",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_128",
+      "symptom_id": "sleep_disorder",
+      "symptom_title": "睡眠障碍",
+      "condition_title": "不宁腿综合征",
+      "cue": "夜间下肢不适，活动后缓解",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_129",
+      "symptom_id": "affective_symptoms",
+      "symptom_title": "情感症状",
+      "condition_title": "抑郁障碍",
+      "cue": "情绪低落、兴趣缺乏和快感缺失",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_130",
+      "symptom_id": "affective_symptoms",
+      "symptom_title": "情感症状",
+      "condition_title": "焦虑症",
+      "cue": "持续焦虑体验",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_relation_131",
+      "symptom_id": "affective_symptoms",
+      "symptom_title": "情感症状",
+      "condition_title": "双相情感障碍",
+      "cue": "抑郁症状可见于该类疾病",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    }
+  ]
+}

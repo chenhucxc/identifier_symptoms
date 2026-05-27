@@ -1,0 +1,176 @@
+{
+  "@@locale": "zh",
+  "appTitle": "究源",
+  "home": "首页",
+  "upload": "上传",
+  "database": "知识库",
+  "profile": "我的",
+  "brandName": "究源",
+  "brandSubtitle": "从症状线索追溯可能原因",
+  "localDatabaseTooltip": "本地库",
+  "describeObservation": "描述你的观察",
+  "symptomInputHint": "例如：手抖、嘴唇发紫、尿味大、腰椎汗毛旺盛...",
+  "medicalDisclaimer": "结果仅作线索整理，急重症请及时就医。",
+  "search": "检索",
+  "localKnowledgeSynced": "本地知识库已同步",
+  "syncSummary": "2,418 条症状、饮食、生活习惯与疾病线索",
+  "update": "更新",
+  "possibleClues": "可能线索",
+  "itemCount": "{count} 项",
+  "@itemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "matchScore": "匹配 {score}",
+  "@matchScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "noResultTitle": "暂时没有命中线索",
+  "noResultBody": "可以换成更具体的部位、颜色、气味、持续时间或诱因。",
+  "importFile": "导入文件",
+  "exportShare": "导出分享",
+  "refresh": "刷新",
+  "importedCount": "已导入 {count} 条知识",
+  "@importedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importFailed": "导入失败：{error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "exportShareOpened": "导出文件已打开分享面板",
+  "exportShareFileText": "究源知识库分享文件",
+  "exportFailed": "导出失败：{error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "readingLocalDatabase": "正在读取本地数据库",
+  "sqliteLocalDatabase": "SQLite 本地知识库",
+  "openingLocalDatabase": "正在打开本机数据库文件。",
+  "databaseSummary": "当前保存 {count} 条线索，可导入 JSON，也可导出分享给别人。",
+  "@databaseSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uploadSymptom": "上传症状",
+  "save": "保存",
+  "symptomInfo": "病症信息",
+  "draft": "草稿",
+  "conditionName": "病症或线索名称",
+  "conditionNameRequired": "请输入病症或线索名称",
+  "clueCategory": "线索分类",
+  "symptomDescription": "症状描述",
+  "symptomDescriptionRequired": "请输入症状描述",
+  "possibleTrigger": "可能诱因",
+  "warningSigns": "需要警惕的伴随表现",
+  "keywords": "关键词",
+  "keywordsHelper": "用顿号或逗号分隔，便于本地检索命中。",
+  "symptomImages": "症状图片",
+  "submitToLocalReview": "提交到本地待审核库",
+  "savedToLocalDatabase": "已保存到本地知识库，可在知识库页导出分享",
+  "editSearchableSymptom": "编辑一条可检索症状",
+  "imageSlotSummary": "已添加 {count} 张图片槽，文字和图片会先进入本地草稿。",
+  "@imageSlotSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addImage": "添加图片",
+  "albumOrCamera": "相册或拍照",
+  "symptomImageNumber": "症状图片 {index}",
+  "@symptomImageNumber": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "continueObserve": "持续观察并补充更多症状细节。",
+  "warningPrefix": "需要警惕：{value}",
+  "@warningPrefix": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "symptomAndTrigger": "症状表现：{symptom}\n可能诱因：{trigger}",
+  "@symptomAndTrigger": {
+    "placeholders": {
+      "symptom": {
+        "type": "String"
+      },
+      "trigger": {
+        "type": "String"
+      }
+    }
+  },
+  "searchHistory": "检索记录",
+  "myUploads": "我的上传",
+  "privacyAndData": "隐私与数据",
+  "localUser": "本地用户",
+  "localUserSubtitle": "草稿、收藏和检索记录优先保存在本机。",
+  "searches": "检索",
+  "drafts": "草稿",
+  "pendingReview": "待审核",
+  "sourceBuiltIn": "内置",
+  "sourceUser": "用户编辑",
+  "sourceImported": "导入",
+  "conditionType": "知识类型",
+  "bodySystem": "身体系统",
+  "urgencyLevel": "风险等级",
+  "redFlagsLabel": "危险信号",
+  "possibleCausesLabel": "可能原因",
+  "referencesLabel": "参考来源",
+  "contributorLabel": "贡献者",
+  "contributorName": "贡献者用户名",
+  "contributorNameHelper": "用于展示这条内容由谁贡献，可留空。",
+  "referenceLinks": "参考文献/来源链接",
+  "referenceLinksHelper": "每行一个链接，仅保存 http 或 https 链接，便于追溯来源。",
+  "conditionTypeDisease": "疾病",
+  "conditionTypeSymptomPattern": "症状组合",
+  "conditionTypeDietLifestyle": "饮食/生活方式",
+  "conditionTypeDevelopmental": "发育/结构线索",
+  "conditionTypeMedication": "药物/补充剂",
+  "conditionTypeEnvironment": "环境诱因",
+  "bodySystemCardiovascular": "心血管/循环",
+  "bodySystemRespiratory": "呼吸",
+  "bodySystemEndocrineMetabolic": "内分泌/代谢",
+  "bodySystemUrinary": "泌尿",
+  "bodySystemDigestive": "消化/饮食",
+  "bodySystemSkinSpine": "皮肤/脊柱",
+  "bodySystemNervous": "神经",
+  "bodySystemGeneral": "全身/综合",
+  "urgencyRoutine": "可观察",
+  "urgencySoon": "建议就诊",
+  "urgencyUrgent": "尽快就医",
+  "urgencyEmergency": "急症",
+  "categoryCirculation": "循环/缺氧线索",
+  "categoryEndocrine": "代谢/内分泌线索",
+  "categoryUrinary": "泌尿/饮食线索",
+  "categorySpineSkin": "皮肤/脊柱线索"
+}

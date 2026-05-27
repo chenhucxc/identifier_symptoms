@@ -1,0 +1,1177 @@
+{
+  "schema": "identifier_symptoms.knowledge.v3",
+  "datasetVersion": "2026.05.18.1",
+  "exportedAt": "2026-05-18T00:00:00.000",
+  "items": [
+    {
+      "id": "diagnostic_fever",
+      "title": "发热",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "general",
+      "urgency": "soon",
+      "summary": "发热属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "发热",
+        "体温升高",
+        "寒战",
+        "畏寒"
+      ],
+      "commonSymptoms": [
+        "体温升高",
+        "寒战",
+        "畏寒"
+      ],
+      "redFlags": [
+        "高热不退",
+        "意识改变",
+        "抽搐"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_mucocutaneous_bleeding",
+      "title": "皮肤黏膜出血",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "general",
+      "urgency": "soon",
+      "summary": "皮肤黏膜出血属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "皮肤黏膜出血",
+        "出血",
+        "瘀点",
+        "瘀斑",
+        "紫癜"
+      ],
+      "commonSymptoms": [
+        "瘀点",
+        "瘀斑",
+        "紫癜"
+      ],
+      "redFlags": [
+        "大片出血",
+        "鼻出血不止",
+        "血尿或黑便"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_edema",
+      "title": "水肿",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "general",
+      "urgency": "soon",
+      "summary": "水肿属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "水肿",
+        "肿胀",
+        "眼睑浮肿",
+        "下肢水肿",
+        "按压凹陷"
+      ],
+      "commonSymptoms": [
+        "眼睑浮肿",
+        "下肢水肿",
+        "按压凹陷"
+      ],
+      "redFlags": [
+        "呼吸困难",
+        "尿量明显减少",
+        "全身迅速加重"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_cough_sputum",
+      "title": "咳嗽与咳痰",
+      "category": "circulation",
+      "conditionType": "symptomPattern",
+      "bodySystem": "respiratory",
+      "urgency": "soon",
+      "summary": "咳嗽与咳痰属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "咳嗽与咳痰",
+        "咳嗽",
+        "干咳",
+        "咳痰",
+        "痰量变化"
+      ],
+      "commonSymptoms": [
+        "干咳",
+        "咳痰",
+        "痰量变化"
+      ],
+      "redFlags": [
+        "咯血",
+        "呼吸困难",
+        "高热"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_hemoptysis",
+      "title": "咯血",
+      "category": "circulation",
+      "conditionType": "symptomPattern",
+      "bodySystem": "respiratory",
+      "urgency": "soon",
+      "summary": "咯血属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "咯血",
+        "咳血",
+        "血丝痰",
+        "鲜红色血液"
+      ],
+      "commonSymptoms": [
+        "咳血",
+        "血丝痰",
+        "鲜红色血液"
+      ],
+      "redFlags": [
+        "大量咯血",
+        "气促",
+        "头晕乏力"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_cyanosis",
+      "title": "发绀",
+      "category": "circulation",
+      "conditionType": "symptomPattern",
+      "bodySystem": "cardiovascular",
+      "urgency": "soon",
+      "summary": "发绀属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "发绀",
+        "颜色改变",
+        "口唇发紫",
+        "指端发紫"
+      ],
+      "commonSymptoms": [
+        "口唇发紫",
+        "指端发紫"
+      ],
+      "redFlags": [
+        "呼吸困难",
+        "意识模糊",
+        "胸痛"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_dyspnea",
+      "title": "呼吸困难",
+      "category": "circulation",
+      "conditionType": "symptomPattern",
+      "bodySystem": "respiratory",
+      "urgency": "soon",
+      "summary": "呼吸困难属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "呼吸困难",
+        "呼吸",
+        "气短",
+        "喘憋",
+        "活动后加重"
+      ],
+      "commonSymptoms": [
+        "气短",
+        "喘憋",
+        "活动后加重"
+      ],
+      "redFlags": [
+        "静息气促",
+        "三凹征",
+        "口唇发紫"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_chest_pain",
+      "title": "胸痛",
+      "category": "circulation",
+      "conditionType": "symptomPattern",
+      "bodySystem": "cardiovascular",
+      "urgency": "soon",
+      "summary": "胸痛属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "胸痛",
+        "疼痛",
+        "胸前区痛",
+        "压榨痛",
+        "呼吸时加重"
+      ],
+      "commonSymptoms": [
+        "胸前区痛",
+        "压榨痛",
+        "呼吸时加重"
+      ],
+      "redFlags": [
+        "持续胸痛",
+        "大汗",
+        "呼吸困难"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_palpitation",
+      "title": "心悸",
+      "category": "circulation",
+      "conditionType": "symptomPattern",
+      "bodySystem": "cardiovascular",
+      "urgency": "soon",
+      "summary": "心悸属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "心悸",
+        "心跳异常",
+        "心慌",
+        "心跳快",
+        "心跳不齐"
+      ],
+      "commonSymptoms": [
+        "心慌",
+        "心跳快",
+        "心跳不齐"
+      ],
+      "redFlags": [
+        "晕厥",
+        "胸痛",
+        "持续心动过速"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_nausea_vomiting",
+      "title": "恶心与呕吐",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "恶心与呕吐属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "恶心与呕吐",
+        "胃肠",
+        "恶心",
+        "呕吐",
+        "反胃"
+      ],
+      "commonSymptoms": [
+        "恶心",
+        "呕吐",
+        "反胃"
+      ],
+      "redFlags": [
+        "呕血",
+        "剧烈腹痛",
+        "脱水"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_heartburn_reflux",
+      "title": "烧心与反流",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "烧心与反流属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "烧心与反流",
+        "胃肠",
+        "烧心",
+        "反酸",
+        "食物反流"
+      ],
+      "commonSymptoms": [
+        "烧心",
+        "反酸",
+        "食物反流"
+      ],
+      "redFlags": [
+        "吞咽困难",
+        "黑便",
+        "进行性消瘦"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_dysphagia",
+      "title": "吞咽困难",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "吞咽困难属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "吞咽困难",
+        "吞咽",
+        "进食梗阻",
+        "吞咽费力"
+      ],
+      "commonSymptoms": [
+        "进食梗阻",
+        "吞咽费力"
+      ],
+      "redFlags": [
+        "无法进食",
+        "呛咳",
+        "进行性加重"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_hematemesis",
+      "title": "呕血",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "呕血属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "呕血",
+        "出血",
+        "呕吐鲜血",
+        "咖啡色呕吐物"
+      ],
+      "commonSymptoms": [
+        "呕吐鲜血",
+        "咖啡色呕吐物"
+      ],
+      "redFlags": [
+        "头晕",
+        "黑便",
+        "冷汗"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_hematochezia",
+      "title": "便血",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "便血属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "便血",
+        "出血",
+        "鲜血便",
+        "暗红便",
+        "排便滴血"
+      ],
+      "commonSymptoms": [
+        "鲜血便",
+        "暗红便",
+        "排便滴血"
+      ],
+      "redFlags": [
+        "大量便血",
+        "黑便",
+        "头晕乏力"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_abdominal_pain",
+      "title": "腹痛",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "腹痛属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "腹痛",
+        "疼痛",
+        "上腹痛",
+        "下腹痛",
+        "绞痛"
+      ],
+      "commonSymptoms": [
+        "上腹痛",
+        "下腹痛",
+        "绞痛"
+      ],
+      "redFlags": [
+        "板状腹",
+        "持续加重",
+        "伴休克表现"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_diarrhea",
+      "title": "腹泻",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "腹泻属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "腹泻",
+        "胃肠",
+        "稀便",
+        "水样便",
+        "次数增多"
+      ],
+      "commonSymptoms": [
+        "稀便",
+        "水样便",
+        "次数增多"
+      ],
+      "redFlags": [
+        "血便",
+        "脱水",
+        "高热"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_constipation",
+      "title": "便秘",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "便秘属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "便秘",
+        "排便",
+        "排便减少",
+        "粪便干结",
+        "排便困难"
+      ],
+      "commonSymptoms": [
+        "排便减少",
+        "粪便干结",
+        "排便困难"
+      ],
+      "redFlags": [
+        "腹胀呕吐",
+        "便血",
+        "停止排气排便"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_jaundice",
+      "title": "黄疸",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "digestive",
+      "urgency": "soon",
+      "summary": "黄疸属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "黄疸",
+        "颜色改变",
+        "皮肤发黄",
+        "巩膜黄染",
+        "尿色加深"
+      ],
+      "commonSymptoms": [
+        "皮肤发黄",
+        "巩膜黄染",
+        "尿色加深"
+      ],
+      "redFlags": [
+        "发热寒战",
+        "意识改变",
+        "腹痛明显"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_low_back_pain",
+      "title": "腰背痛",
+      "category": "spineSkin",
+      "conditionType": "symptomPattern",
+      "bodySystem": "skinSpine",
+      "urgency": "soon",
+      "summary": "腰背痛属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "腰背痛",
+        "疼痛",
+        "腰痛",
+        "背痛",
+        "活动受限"
+      ],
+      "commonSymptoms": [
+        "腰痛",
+        "背痛",
+        "活动受限"
+      ],
+      "redFlags": [
+        "下肢无力",
+        "大小便异常",
+        "外伤后剧痛"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_arthralgia",
+      "title": "关节痛",
+      "category": "spineSkin",
+      "conditionType": "symptomPattern",
+      "bodySystem": "skinSpine",
+      "urgency": "soon",
+      "summary": "关节痛属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "关节痛",
+        "疼痛",
+        "红肿热痛",
+        "晨僵"
+      ],
+      "commonSymptoms": [
+        "关节痛",
+        "红肿热痛",
+        "晨僵"
+      ],
+      "redFlags": [
+        "高热",
+        "多个关节红肿",
+        "活动明显受限"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_hematuria",
+      "title": "血尿",
+      "category": "urinary",
+      "conditionType": "symptomPattern",
+      "bodySystem": "urinary",
+      "urgency": "soon",
+      "summary": "血尿属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "血尿",
+        "尿液异常",
+        "尿色发红",
+        "洗肉水样尿"
+      ],
+      "commonSymptoms": [
+        "尿色发红",
+        "洗肉水样尿"
+      ],
+      "redFlags": [
+        "腰痛",
+        "尿不出",
+        "血块"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_urinary_irritation",
+      "title": "尿频、尿急与尿痛",
+      "category": "urinary",
+      "conditionType": "symptomPattern",
+      "bodySystem": "urinary",
+      "urgency": "soon",
+      "summary": "尿频、尿急与尿痛属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "尿频、尿急与尿痛",
+        "排尿",
+        "尿频",
+        "尿急",
+        "尿痛"
+      ],
+      "commonSymptoms": [
+        "尿频",
+        "尿急",
+        "尿痛"
+      ],
+      "redFlags": [
+        "发热腰痛",
+        "血尿",
+        "孕期症状"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_urine_volume_change",
+      "title": "少尿、无尿与多尿",
+      "category": "urinary",
+      "conditionType": "symptomPattern",
+      "bodySystem": "urinary",
+      "urgency": "soon",
+      "summary": "少尿、无尿与多尿属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "少尿、无尿与多尿",
+        "尿量",
+        "尿量减少",
+        "无尿",
+        "尿量增多"
+      ],
+      "commonSymptoms": [
+        "尿量减少",
+        "无尿",
+        "尿量增多"
+      ],
+      "redFlags": [
+        "无尿",
+        "意识改变",
+        "明显口渴脱水"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_urinary_incontinence",
+      "title": "尿失禁",
+      "category": "urinary",
+      "conditionType": "symptomPattern",
+      "bodySystem": "urinary",
+      "urgency": "soon",
+      "summary": "尿失禁属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "尿失禁",
+        "排尿",
+        "漏尿",
+        "控制不住排尿"
+      ],
+      "commonSymptoms": [
+        "漏尿",
+        "控制不住排尿"
+      ],
+      "redFlags": [
+        "会阴麻木",
+        "下肢无力",
+        "急性发生"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_dysuria",
+      "title": "排尿困难",
+      "category": "urinary",
+      "conditionType": "symptomPattern",
+      "bodySystem": "urinary",
+      "urgency": "soon",
+      "summary": "排尿困难属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "排尿困难",
+        "排尿",
+        "排尿费力",
+        "尿线变细",
+        "尿潴留"
+      ],
+      "commonSymptoms": [
+        "排尿费力",
+        "尿线变细",
+        "尿潴留"
+      ],
+      "redFlags": [
+        "完全尿不出",
+        "下腹胀痛",
+        "发热"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_vaginal_bleeding",
+      "title": "阴道流血",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "general",
+      "urgency": "soon",
+      "summary": "阴道流血属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "阴道流血",
+        "出血",
+        "非经期出血",
+        "经量异常",
+        "接触性出血"
+      ],
+      "commonSymptoms": [
+        "非经期出血",
+        "经量异常",
+        "接触性出血"
+      ],
+      "redFlags": [
+        "妊娠相关出血",
+        "大量出血",
+        "晕厥"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_obesity",
+      "title": "肥胖",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "endocrineMetabolic",
+      "urgency": "soon",
+      "summary": "肥胖属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "肥胖",
+        "体重",
+        "体重增加",
+        "腰围增加"
+      ],
+      "commonSymptoms": [
+        "体重增加",
+        "腰围增加"
+      ],
+      "redFlags": [
+        "短期快速增加",
+        "浮肿",
+        "呼吸暂停"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_weight_loss",
+      "title": "消瘦",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "general",
+      "urgency": "soon",
+      "summary": "消瘦属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "消瘦",
+        "体重",
+        "体重下降",
+        "食欲减退"
+      ],
+      "commonSymptoms": [
+        "体重下降",
+        "食欲减退"
+      ],
+      "redFlags": [
+        "短期明显消瘦",
+        "吞咽困难",
+        "黑便"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_headache",
+      "title": "头痛",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "nervous",
+      "urgency": "soon",
+      "summary": "头痛属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "头痛",
+        "疼痛",
+        "搏动痛",
+        "胀痛"
+      ],
+      "commonSymptoms": [
+        "头痛",
+        "搏动痛",
+        "胀痛"
+      ],
+      "redFlags": [
+        "突发最严重头痛",
+        "意识改变",
+        "肢体无力"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_vertigo",
+      "title": "眩晕",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "nervous",
+      "urgency": "soon",
+      "summary": "眩晕属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "眩晕",
+        "神经",
+        "天旋地转",
+        "恶心",
+        "平衡差"
+      ],
+      "commonSymptoms": [
+        "天旋地转",
+        "恶心",
+        "平衡差"
+      ],
+      "redFlags": [
+        "说话不清",
+        "肢体无力",
+        "持续不缓解"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_syncope",
+      "title": "晕厥",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "nervous",
+      "urgency": "soon",
+      "summary": "晕厥属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "晕厥",
+        "意识",
+        "短暂意识丧失",
+        "眼前发黑"
+      ],
+      "commonSymptoms": [
+        "短暂意识丧失",
+        "眼前发黑"
+      ],
+      "redFlags": [
+        "胸痛",
+        "心悸",
+        "反复发作"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_convulsion",
+      "title": "抽搐与惊厥",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "nervous",
+      "urgency": "soon",
+      "summary": "抽搐与惊厥属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "抽搐与惊厥",
+        "神经",
+        "肢体抽动",
+        "牙关紧闭",
+        "意识丧失"
+      ],
+      "commonSymptoms": [
+        "肢体抽动",
+        "牙关紧闭",
+        "意识丧失"
+      ],
+      "redFlags": [
+        "持续抽搐",
+        "发热",
+        "首次发作"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_consciousness_disorder",
+      "title": "意识障碍",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "nervous",
+      "urgency": "soon",
+      "summary": "意识障碍属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "意识障碍",
+        "意识",
+        "嗜睡",
+        "昏睡",
+        "昏迷"
+      ],
+      "commonSymptoms": [
+        "嗜睡",
+        "昏睡",
+        "昏迷"
+      ],
+      "redFlags": [
+        "突发",
+        "抽搐",
+        "偏瘫"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_sleep_disorder",
+      "title": "睡眠障碍",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "general",
+      "urgency": "soon",
+      "summary": "睡眠障碍属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "睡眠障碍",
+        "睡眠",
+        "失眠",
+        "嗜睡",
+        "睡眠中异常行为"
+      ],
+      "commonSymptoms": [
+        "失眠",
+        "嗜睡",
+        "睡眠中异常行为"
+      ],
+      "redFlags": [
+        "呼吸暂停",
+        "日间嗜睡明显",
+        "伤人伤己风险"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    },
+    {
+      "id": "diagnostic_affective_symptoms",
+      "title": "情感症状",
+      "category": "endocrine",
+      "conditionType": "symptomPattern",
+      "bodySystem": "general",
+      "urgency": "soon",
+      "summary": "情感症状属于诊断学常见症状主题，可结合出现方式、伴随表现和危险信号继续判断。",
+      "keywords": [
+        "情感症状",
+        "情绪",
+        "情绪低落",
+        "焦虑",
+        "兴趣下降"
+      ],
+      "commonSymptoms": [
+        "情绪低落",
+        "焦虑",
+        "兴趣下降"
+      ],
+      "redFlags": [
+        "自伤想法",
+        "明显功能受损",
+        "伴精神行为异常"
+      ],
+      "possibleCauses": [],
+      "selfCare": "记录出现时间、诱因、持续时长和伴随表现；如出现危险信号，应及时就医。",
+      "reason": "该条目依据《诊断学》第10版（人民卫生出版社）第一篇 常见症状整理，用于帮助把用户描述归入标准症状主题。",
+      "nextStep": "继续补充部位、持续时间、诱因和伴随症状，以便进一步缩小可能范围。",
+      "source": "imported",
+      "referenceLinks": [],
+      "contributorName": "diagnostics textbook seed",
+      "imagePaths": []
+    }
+  ]
+}

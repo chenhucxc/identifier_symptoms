@@ -1,0 +1,259 @@
+{
+  "schema": "identifier_symptoms.diagnostic_features.v3",
+  "datasetVersion": "2026.05.18.1",
+  "sourceTitle": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状",
+  "items": [
+    {
+      "id": "diagnostic_feature_1",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "dimension": "热度",
+      "label": "低热",
+      "cue": "37.3～38℃",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_2",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "dimension": "热度",
+      "label": "中等度热",
+      "cue": "38.1～39℃",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_3",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "dimension": "热度",
+      "label": "高热",
+      "cue": "39.1～41℃",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_4",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "dimension": "热度",
+      "label": "超高热",
+      "cue": "41℃以上",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_5",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "dimension": "起病方式",
+      "label": "骤升型",
+      "cue": "数小时内升至高热，常伴寒战",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_6",
+      "symptom_id": "fever",
+      "symptom_title": "发热",
+      "dimension": "起病方式",
+      "label": "缓升型",
+      "cue": "数日内逐渐升高",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_7",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "dimension": "痰液特征",
+      "label": "铁锈色痰",
+      "cue": "提示肺炎球菌肺炎线索",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_8",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "dimension": "痰液特征",
+      "label": "粉红色泡沫样痰",
+      "cue": "提示肺水肿线索",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_9",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "dimension": "痰液特征",
+      "label": "恶臭痰",
+      "cue": "提示厌氧菌感染线索",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_10",
+      "symptom_id": "cough_sputum",
+      "symptom_title": "咳嗽与咳痰",
+      "dimension": "痰量",
+      "label": "大量痰",
+      "cue": "常见于支气管扩张、肺脓肿等",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_11",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "dimension": "出血量",
+      "label": "痰中带血",
+      "cue": "少量咯血的常见表现",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_12",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "dimension": "出血量",
+      "label": "小量咯血",
+      "cue": "每日咯血量较少",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_13",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "dimension": "出血量",
+      "label": "中等量咯血",
+      "cue": "需要结合生命体征判断风险",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_14",
+      "symptom_id": "hemoptysis",
+      "symptom_title": "咯血",
+      "dimension": "出血量",
+      "label": "大咯血",
+      "cue": "可致窒息，需高度警惕",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_15",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "dimension": "类型",
+      "label": "吸气性",
+      "cue": "吸气显著费力，可见三凹征",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_16",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "dimension": "类型",
+      "label": "呼气性",
+      "cue": "呼气费力、呼气延长，常伴哮鸣音",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_17",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "dimension": "类型",
+      "label": "混合性",
+      "cue": "吸气和呼气均费力",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_18",
+      "symptom_id": "dyspnea",
+      "symptom_title": "呼吸困难",
+      "dimension": "类型",
+      "label": "心源性",
+      "cue": "活动或卧位加重，坐位缓解",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_19",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "dimension": "疼痛性质",
+      "label": "撕裂样痛",
+      "cue": "可见于自发性气胸",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_20",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "dimension": "疼痛性质",
+      "label": "压榨样痛",
+      "cue": "需注意心绞痛或心肌梗死",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_21",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "dimension": "疼痛性质",
+      "label": "刀割样或触电样痛",
+      "cue": "可见于肋间神经痛",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_22",
+      "symptom_id": "chest_pain",
+      "symptom_title": "胸痛",
+      "dimension": "疼痛性质",
+      "label": "烧灼样痛",
+      "cue": "可见于反流性食管炎",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_23",
+      "symptom_id": "abdominal_pain",
+      "symptom_title": "腹痛",
+      "dimension": "机制",
+      "label": "内脏性腹痛",
+      "cue": "部位不确切，常伴恶心出汗",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_24",
+      "symptom_id": "abdominal_pain",
+      "symptom_title": "腹痛",
+      "dimension": "机制",
+      "label": "躯体性腹痛",
+      "cue": "定位准确，持续剧烈，咳嗽时加重",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_25",
+      "symptom_id": "abdominal_pain",
+      "symptom_title": "腹痛",
+      "dimension": "机制",
+      "label": "牵涉痛",
+      "cue": "可放射到相应体表部位",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_26",
+      "symptom_id": "jaundice",
+      "symptom_title": "黄疸",
+      "dimension": "分类",
+      "label": "溶血性黄疸",
+      "cue": "常见浅柠檬色，可伴贫血",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_27",
+      "symptom_id": "jaundice",
+      "symptom_title": "黄疸",
+      "dimension": "分类",
+      "label": "肝细胞性黄疸",
+      "cue": "可伴乏力、食欲减退",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    },
+    {
+      "id": "diagnostic_feature_28",
+      "symptom_id": "jaundice",
+      "symptom_title": "黄疸",
+      "dimension": "分类",
+      "label": "胆汁淤积性黄疸",
+      "cue": "尿色深、粪色浅或呈白陶土色",
+      "source_title": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状"
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "schema": "identifier_symptoms.diagnostic_symptoms.v2",
+  "datasetVersion": "2026.05.18.1",
+  "sourceTitle": "《诊断学》第10版（人民卫生出版社）第一篇 常见症状",
+  "items": [
+    {
+      "id": "fever",
+      "order": 1,
+      "title": "发热",
+      "family": "发热",
+      "bodySystem": "general",
+      "examples": [
+        "体温升高",
+        "寒战",
+        "畏寒"
+      ],
+      "redFlags": [
+        "高热不退",
+        "意识改变",
+        "抽搐"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "mucocutaneous_bleeding",
+      "order": 2,
+      "title": "皮肤黏膜出血",
+      "family": "出血",
+      "bodySystem": "general",
+      "examples": [
+        "瘀点",
+        "瘀斑",
+        "紫癜"
+      ],
+      "redFlags": [
+        "大片出血",
+        "鼻出血不止",
+        "血尿或黑便"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "edema",
+      "order": 3,
+      "title": "水肿",
+      "family": "肿胀",
+      "bodySystem": "general",
+      "examples": [
+        "眼睑浮肿",
+        "下肢水肿",
+        "按压凹陷"
+      ],
+      "redFlags": [
+        "呼吸困难",
+        "尿量明显减少",
+        "全身迅速加重"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "cough_sputum",
+      "order": 4,
+      "title": "咳嗽与咳痰",
+      "family": "咳嗽",
+      "bodySystem": "respiratory",
+      "examples": [
+        "干咳",
+        "咳痰",
+        "痰量变化"
+      ],
+      "redFlags": [
+        "咯血",
+        "呼吸困难",
+        "高热"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "hemoptysis",
+      "order": 5,
+      "title": "咯血",
+      "family": "咯血",
+      "bodySystem": "respiratory",
+      "examples": [
+        "咳血",
+        "血丝痰",
+        "鲜红色血液"
+      ],
+      "redFlags": [
+        "大量咯血",
+        "气促",
+        "头晕乏力"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "cyanosis",
+      "order": 6,
+      "title": "发绀",
+      "family": "颜色改变",
+      "bodySystem": "cardiovascular",
+      "examples": [
+        "口唇发紫",
+        "指端发紫"
+      ],
+      "redFlags": [
+        "呼吸困难",
+        "意识模糊",
+        "胸痛"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "dyspnea",
+      "order": 7,
+      "title": "呼吸困难",
+      "family": "呼吸",
+      "bodySystem": "respiratory",
+      "examples": [
+        "气短",
+        "喘憋",
+        "活动后加重"
+      ],
+      "redFlags": [
+        "静息气促",
+        "三凹征",
+        "口唇发紫"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "chest_pain",
+      "order": 8,
+      "title": "胸痛",
+      "family": "疼痛",
+      "bodySystem": "cardiovascular",
+      "examples": [
+        "胸前区痛",
+        "压榨痛",
+        "呼吸时加重"
+      ],
+      "redFlags": [
+        "持续胸痛",
+        "大汗",
+        "呼吸困难"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "palpitation",
+      "order": 9,
+      "title": "心悸",
+      "family": "心跳异常",
+      "bodySystem": "cardiovascular",
+      "examples": [
+        "心慌",
+        "心跳快",
+        "心跳不齐"
+      ],
+      "redFlags": [
+        "晕厥",
+        "胸痛",
+        "持续心动过速"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "nausea_vomiting",
+      "order": 10,
+      "title": "恶心与呕吐",
+      "family": "胃肠",
+      "bodySystem": "digestive",
+      "examples": [
+        "恶心",
+        "呕吐",
+        "反胃"
+      ],
+      "redFlags": [
+        "呕血",
+        "剧烈腹痛",
+        "脱水"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "heartburn_reflux",
+      "order": 11,
+      "title": "烧心与反流",
+      "family": "胃肠",
+      "bodySystem": "digestive",
+      "examples": [
+        "烧心",
+        "反酸",
+        "食物反流"
+      ],
+      "redFlags": [
+        "吞咽困难",
+        "黑便",
+        "进行性消瘦"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "dysphagia",
+      "order": 12,
+      "title": "吞咽困难",
+      "family": "吞咽",
+      "bodySystem": "digestive",
+      "examples": [
+        "进食梗阻",
+        "吞咽费力"
+      ],
+      "redFlags": [
+        "无法进食",
+        "呛咳",
+        "进行性加重"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "hematemesis",
+      "order": 13,
+      "title": "呕血",
+      "family": "出血",
+      "bodySystem": "digestive",
+      "examples": [
+        "呕吐鲜血",
+        "咖啡色呕吐物"
+      ],
+      "redFlags": [
+        "头晕",
+        "黑便",
+        "冷汗"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "hematochezia",
+      "order": 14,
+      "title": "便血",
+      "family": "出血",
+      "bodySystem": "digestive",
+      "examples": [
+        "鲜血便",
+        "暗红便",
+        "排便滴血"
+      ],
+      "redFlags": [
+        "大量便血",
+        "黑便",
+        "头晕乏力"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "abdominal_pain",
+      "order": 15,
+      "title": "腹痛",
+      "family": "疼痛",
+      "bodySystem": "digestive",
+      "examples": [
+        "上腹痛",
+        "下腹痛",
+        "绞痛"
+      ],
+      "redFlags": [
+        "板状腹",
+        "持续加重",
+        "伴休克表现"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "diarrhea",
+      "order": 16,
+      "title": "腹泻",
+      "family": "胃肠",
+      "bodySystem": "digestive",
+      "examples": [
+        "稀便",
+        "水样便",
+        "次数增多"
+      ],
+      "redFlags": [
+        "血便",
+        "脱水",
+        "高热"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "constipation",
+      "order": 17,
+      "title": "便秘",
+      "family": "排便",
+      "bodySystem": "digestive",
+      "examples": [
+        "排便减少",
+        "粪便干结",
+        "排便困难"
+      ],
+      "redFlags": [
+        "腹胀呕吐",
+        "便血",
+        "停止排气排便"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "jaundice",
+      "order": 18,
+      "title": "黄疸",
+      "family": "颜色改变",
+      "bodySystem": "digestive",
+      "examples": [
+        "皮肤发黄",
+        "巩膜黄染",
+        "尿色加深"
+      ],
+      "redFlags": [
+        "发热寒战",
+        "意识改变",
+        "腹痛明显"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "low_back_pain",
+      "order": 19,
+      "title": "腰背痛",
+      "family": "疼痛",
+      "bodySystem": "musculoskeletal",
+      "examples": [
+        "腰痛",
+        "背痛",
+        "活动受限"
+      ],
+      "redFlags": [
+        "下肢无力",
+        "大小便异常",
+        "外伤后剧痛"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "arthralgia",
+      "order": 20,
+      "title": "关节痛",
+      "family": "疼痛",
+      "bodySystem": "musculoskeletal",
+      "examples": [
+        "关节痛",
+        "红肿热痛",
+        "晨僵"
+      ],
+      "redFlags": [
+        "高热",
+        "多个关节红肿",
+        "活动明显受限"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "hematuria",
+      "order": 21,
+      "title": "血尿",
+      "family": "尿液异常",
+      "bodySystem": "urinary",
+      "examples": [
+        "尿色发红",
+        "洗肉水样尿"
+      ],
+      "redFlags": [
+        "腰痛",
+        "尿不出",
+        "血块"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "urinary_irritation",
+      "order": 22,
+      "title": "尿频、尿急与尿痛",
+      "family": "排尿",
+      "bodySystem": "urinary",
+      "examples": [
+        "尿频",
+        "尿急",
+        "尿痛"
+      ],
+      "redFlags": [
+        "发热腰痛",
+        "血尿",
+        "孕期症状"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "urine_volume_change",
+      "order": 23,
+      "title": "少尿、无尿与多尿",
+      "family": "尿量",
+      "bodySystem": "urinary",
+      "examples": [
+        "尿量减少",
+        "无尿",
+        "尿量增多"
+      ],
+      "redFlags": [
+        "无尿",
+        "意识改变",
+        "明显口渴脱水"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "urinary_incontinence",
+      "order": 24,
+      "title": "尿失禁",
+      "family": "排尿",
+      "bodySystem": "urinary",
+      "examples": [
+        "漏尿",
+        "控制不住排尿"
+      ],
+      "redFlags": [
+        "会阴麻木",
+        "下肢无力",
+        "急性发生"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "dysuria",
+      "order": 25,
+      "title": "排尿困难",
+      "family": "排尿",
+      "bodySystem": "urinary",
+      "examples": [
+        "排尿费力",
+        "尿线变细",
+        "尿潴留"
+      ],
+      "redFlags": [
+        "完全尿不出",
+        "下腹胀痛",
+        "发热"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "vaginal_bleeding",
+      "order": 26,
+      "title": "阴道流血",
+      "family": "出血",
+      "bodySystem": "gynecology",
+      "examples": [
+        "非经期出血",
+        "经量异常",
+        "接触性出血"
+      ],
+      "redFlags": [
+        "妊娠相关出血",
+        "大量出血",
+        "晕厥"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "obesity",
+      "order": 27,
+      "title": "肥胖",
+      "family": "体重",
+      "bodySystem": "endocrineMetabolic",
+      "examples": [
+        "体重增加",
+        "腰围增加"
+      ],
+      "redFlags": [
+        "短期快速增加",
+        "浮肿",
+        "呼吸暂停"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "weight_loss",
+      "order": 28,
+      "title": "消瘦",
+      "family": "体重",
+      "bodySystem": "general",
+      "examples": [
+        "体重下降",
+        "食欲减退"
+      ],
+      "redFlags": [
+        "短期明显消瘦",
+        "吞咽困难",
+        "黑便"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "headache",
+      "order": 29,
+      "title": "头痛",
+      "family": "疼痛",
+      "bodySystem": "nervous",
+      "examples": [
+        "头痛",
+        "搏动痛",
+        "胀痛"
+      ],
+      "redFlags": [
+        "突发最严重头痛",
+        "意识改变",
+        "肢体无力"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "vertigo",
+      "order": 30,
+      "title": "眩晕",
+      "family": "神经",
+      "bodySystem": "nervous",
+      "examples": [
+        "天旋地转",
+        "恶心",
+        "平衡差"
+      ],
+      "redFlags": [
+        "说话不清",
+        "肢体无力",
+        "持续不缓解"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "syncope",
+      "order": 31,
+      "title": "晕厥",
+      "family": "意识",
+      "bodySystem": "nervous",
+      "examples": [
+        "短暂意识丧失",
+        "眼前发黑"
+      ],
+      "redFlags": [
+        "胸痛",
+        "心悸",
+        "反复发作"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "convulsion",
+      "order": 32,
+      "title": "抽搐与惊厥",
+      "family": "神经",
+      "bodySystem": "nervous",
+      "examples": [
+        "肢体抽动",
+        "牙关紧闭",
+        "意识丧失"
+      ],
+      "redFlags": [
+        "持续抽搐",
+        "发热",
+        "首次发作"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "consciousness_disorder",
+      "order": 33,
+      "title": "意识障碍",
+      "family": "意识",
+      "bodySystem": "nervous",
+      "examples": [
+        "嗜睡",
+        "昏睡",
+        "昏迷"
+      ],
+      "redFlags": [
+        "突发",
+        "抽搐",
+        "偏瘫"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "sleep_disorder",
+      "order": 34,
+      "title": "睡眠障碍",
+      "family": "睡眠",
+      "bodySystem": "general",
+      "examples": [
+        "失眠",
+        "嗜睡",
+        "睡眠中异常行为"
+      ],
+      "redFlags": [
+        "呼吸暂停",
+        "日间嗜睡明显",
+        "伤人伤己风险"
+      ],
+      "userObservable": true
+    },
+    {
+      "id": "affective_symptoms",
+      "order": 35,
+      "title": "情感症状",
+      "family": "情绪",
+      "bodySystem": "general",
+      "examples": [
+        "情绪低落",
+        "焦虑",
+        "兴趣下降"
+      ],
+      "redFlags": [
+        "自伤想法",
+        "明显功能受损",
+        "伴精神行为异常"
+      ],
+      "userObservable": true
+    }
+  ]
+}
